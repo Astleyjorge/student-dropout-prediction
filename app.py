@@ -9,7 +9,7 @@ model = joblib.load("dropout_model.pkl")
 
 class Student(BaseModel):
     age_at_enrollment: int 
-    admisson_grade: float 
+    admission_grade: float 
     scholarship_holder: int 
     debtor: int 
     tuition_fees_up_to_date: int 
@@ -21,7 +21,7 @@ class Student(BaseModel):
 def predict_dropout(student: Student):
     data = pd.DataFrame([{
         "Age at enrollment": student.age_at_enrollment,
-        "Admission grade": student.admisson_grade,
+        "Admission grade": student.admission_grade,
         "Scholarship holder": student.scholarship_holder,
         "Debtor": student.debtor,
         "Tuition fees up to date": student.tuition_fees_up_to_date,

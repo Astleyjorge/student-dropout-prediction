@@ -29,6 +29,7 @@ if st.button("Predict"):
 
     try: 
         response = requests.post(API_URL, json=payload, timeout=10)
+        st.write(response.text)
         response.raise_for_status()
         result = response.json()
     except requests.exceptions.RequestException:
